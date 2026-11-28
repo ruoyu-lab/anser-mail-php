@@ -6,11 +6,8 @@ extension, no other dependencies; checked with PHPStan at its strictest level.
 ## Install
 
 ```bash
-composer config repositories.anser-mail vcs https://github.com/ruoyu-lab/anser-mail-php
 composer require anser-mail/anser-mail
 ```
-
-It is not on Packagist yet, so Composer reads it from GitHub.
 
 ## Sending
 
