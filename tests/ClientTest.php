@@ -75,7 +75,7 @@ final class ClientTest extends TestCase
         self::assertSame(['category' => 'welcome'], $req['body']['tags']);
         self::assertSame('Bearer ms_test', $req['headers']['Authorization']);
         self::assertMatchesRegularExpression('/^anser-[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/', $req['headers']['Idempotency-Key']);
-        self::assertStringStartsWith('ansermail-php/', $req['headers']['User-Agent']);
+        self::assertStringStartsWith('anser-mail-php/', $req['headers']['User-Agent']);
         self::assertSame(base64_encode('你好'), $req['body']['attachments'][0]['content']);
         self::assertSame('2026-12-01T09:00:00.000+00:00', $req['body']['scheduled_at']);
     }

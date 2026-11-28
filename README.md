@@ -1,13 +1,13 @@
-# ansermail/ansermail (PHP)
+# anser-mail/anser-mail (PHP)
 
-The PHP SDK for [Anser](https://mail.ruoyulab.dev): send and receive email through its HTTP API. PHP 8.1+ with the curl
+The PHP SDK for [Anser Mail](https://mail.ruoyulab.dev): send and receive email through its HTTP API. PHP 8.1+ with the curl
 extension, no other dependencies; checked with PHPStan at its strictest level.
 
 ## Install
 
 ```bash
-composer config repositories.ansermail vcs https://github.com/ruoyu-lab/ansermail-php
-composer require ansermail/ansermail
+composer config repositories.anser-mail vcs https://github.com/ruoyu-lab/anser-mail-php
+composer require anser-mail/anser-mail
 ```
 
 It is not on Packagist yet, so Composer reads it from GitHub.

@@ -18,7 +18,7 @@ use Anser\Resources\Usage;
 use Anser\Resources\Webhooks;
 
 /**
- * The 鸿雁 / Anser SDK: send and receive email through the HTTP API.
+ * The 鸿雁 / Anser Mail SDK: send and receive email through the HTTP API.
  *
  *     $anser = new Anser\Client('ms_…');
  *     $email = $anser->emails->send([

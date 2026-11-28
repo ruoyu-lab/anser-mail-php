@@ -1,6 +1,6 @@
 {
-  "name": "ansermail/ansermail",
-  "description": "The SDK for 鸿雁 / Anser: send and receive email through its HTTP API",
+  "name": "anser-mail/anser-mail",
+  "description": "The SDK for 鸿雁 / Anser Mail: send and receive email through its HTTP API",
   "type": "library",
   "keywords": [
     "anser",
@@ -9,11 +9,11 @@
     "transactional-email",
     "webhooks"
   ],
-  "homepage": "https://github.com/ruoyu-lab/ansermail-php",
+  "homepage": "https://github.com/ruoyu-lab/anser-mail-php",
   "license": "MIT",
   "support": {
-    "issues": "https://github.com/ruoyu-lab/ansermail-php/issues",
-    "source": "https://github.com/ruoyu-lab/ansermail-php",
+    "issues": "https://github.com/ruoyu-lab/anser-mail-php/issues",
+    "source": "https://github.com/ruoyu-lab/anser-mail-php",
     "docs": "https://mail.ruoyulab.dev/docs/api"
   },
   "require": {

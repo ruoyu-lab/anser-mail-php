@@ -7,7 +7,7 @@ namespace Anser;
 /** @internal requests, retries and pagination for the resources */
 final class Http
 {
-    public const VERSION = '0.1.0';
+    public const VERSION = '0.2.0';
     public const DEFAULT_BASE_URL = 'https://mail.ruoyulab.dev';
 
     private readonly string $apiKey;
@@ -57,7 +57,7 @@ final class Http
         }
         $headers = $this->headers + [];
         $headers['Authorization'] = "Bearer {$this->apiKey}";
-        $headers['User-Agent'] = 'ansermail-php/' . self::VERSION;
+        $headers['User-Agent'] = 'anser-mail-php/' . self::VERSION;
         $headers['Accept'] = $raw ? '*/*' : 'application/json';
         $payload = null;
         if ($body !== null) {
